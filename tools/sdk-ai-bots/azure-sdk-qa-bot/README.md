@@ -1,5 +1,7 @@
 # Overview of the Azure SDK QA Bot
 
+<!-- Temporary chatbot PR label test. -->
+
 ## Get started with the template
 
 > **Prerequisites**
