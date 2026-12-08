@@ -102,17 +102,11 @@
 ###########
 # Azure SDK Q&A Bot
 ###########
-# PRLabel: %Teams Chatbot
 /tools/sdk-ai-bots/                                 @lirenhe @chunyu3 @JiaqiZhang-Dev
-# PRLabel: %Teams Chatbot
 /tools/sdk-ai-bots/azure-sdk-qa-bot-backend         @JiaqiZhang-Dev
-# PRLabel: %Teams Chatbot
 /tools/sdk-ai-bots/azure-sdk-qa-bot                 @chunyu3 @JiaqiZhang-Dev
-# PRLabel: %Teams Chatbot
 /tools/sdk-ai-bots/azure-sdk-qa-bot-evaluation      @chunyu3
-# PRLabel: %Teams Chatbot
 /tools/sdk-ai-bots/azure-sdk-qa-bot-function        @JiaqiZhang-Dev
-# PRLabel: %Teams Chatbot
 /tools/sdk-ai-bots/azure-sdk-qa-bot-backend-shared  @chunyu3 @JiaqiZhang-Dev
 
 # Add owners for notifications for specific pipelines
